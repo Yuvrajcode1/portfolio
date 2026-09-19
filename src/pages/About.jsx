@@ -7,6 +7,7 @@ import { AiOutlineMail } from "react-icons/ai";
 import { MdOutlineLanguage } from "react-icons/md";
 import { MdOutlineModeStandby } from "react-icons/md";
 import { IoBagAddOutline } from "react-icons/io5";
+import portfolio from "../assets/portfolio-image.jpeg"
 
 
 const About = () => {
@@ -73,7 +74,7 @@ const About = () => {
 
           <div className=" hidden md:flex justify-center">
             <div className=" bg-yellow-300 w-60 h-60 rounded-full flex items-center justify-center">
-              <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=600" alt="Profile" className="w-56 h-56 rounded-full object-cover" />
+              <img src={portfolio} alt="Profile" className="w-56 h-56 rounded-full object-cover" />
             </div>
           </div>
         </div>
